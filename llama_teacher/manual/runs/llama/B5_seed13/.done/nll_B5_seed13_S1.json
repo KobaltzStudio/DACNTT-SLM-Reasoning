@@ -1,0 +1,4 @@
+{
+  "command": "/workspace/venv/bin/python /workspace/llama_manual/scripts/compute_nll.py --tag B5_seed13_S1 --out /workspace/llama_manual/runs/llama/B5_seed13/S1/nll.jsonl --pool /workspace/llama_manual/trajectory/pool/pool_llama_verified.jsonl --batch-size 16 --dtype auto --adapter /workspace/llama_manual/runs/llama/B5_seed13/S1/adapter",
+  "elapsed_seconds": 364.1
+}

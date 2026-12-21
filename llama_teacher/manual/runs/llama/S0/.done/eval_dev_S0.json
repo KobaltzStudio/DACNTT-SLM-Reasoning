@@ -1,0 +1,4 @@
+{
+  "command": "/workspace/venv/bin/python /workspace/llama_manual/scripts/eval_student.py --tag S0 --split dev --out /workspace/llama_manual/runs/llama/S0/eval_dev.jsonl --backend vllm --dtype auto",
+  "elapsed_seconds": 619.5
+}

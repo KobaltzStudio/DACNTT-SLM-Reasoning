@@ -1,0 +1,20 @@
+{
+  "complete": true,
+  "raw": 5500,
+  "raw_expected": 5500,
+  "verified": 4913,
+  "eligible_problems": 1085,
+  "excluded_by_reason": {
+    "invalid_answer": 549,
+    "invalid_format": 28,
+    "schema": 10
+  },
+  "mean_response_tokens": 179.63,
+  "sha256": {
+    "pool_llama_teacher_raw.jsonl": "267095f5c6804f9e61b919ba5f0c5bd326ba88b6977da7858ec4156f243c87d0",
+    "pool_llama_capability_predictions.jsonl": "692f51306b872d4c50d7c9776efc57649011c56512b68f8a6d9f1bb60501f8a2",
+    "pool_llama_verified.jsonl": "a619dfb95865338acbbe68650adf8eeb5ccdeb0daaa20f575eea052dc37e0ee2",
+    "pool_llama_excluded.jsonl": "0fa905cc086ca49f0e80586d13e38130a1a32fdff5044ce1f5b4ca217b5da631",
+    "pool_llama_tokens.jsonl": "02fbca3502ace597a42cdee9186bae206539c3706b1327811f8ec9ff0850c9a5"
+  }
+}
