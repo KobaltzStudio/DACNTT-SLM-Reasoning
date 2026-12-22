@@ -1,0 +1,4 @@
+{
+  "command": "/workspace/venv/bin/python /workspace/llama_manual/scripts/eval_student.py --tag B2_seed42_S3 --split dev --out /workspace/llama_manual/runs/llama/B2_seed42/S3/eval_dev.jsonl --backend vllm --dtype auto --adapter /workspace/llama_manual/runs/llama/B2_seed42/S3/adapter",
+  "elapsed_seconds": 429.0
+}

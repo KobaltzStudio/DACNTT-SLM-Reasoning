@@ -1,0 +1,4 @@
+{
+  "command": "/workspace/venv/bin/python /workspace/llama_manual/scripts/train_round.py --seed 42 --train-set /workspace/llama_manual/runs/llama/B4_seed42/round_002/train_set.json --adapter-dir /workspace/llama_manual/runs/llama/B4_seed42/S3/adapter --micro-batch 8 --dtype auto --init-adapter /workspace/llama_manual/runs/llama/B4_seed42/S2/adapter",
+  "elapsed_seconds": 245.0
+}

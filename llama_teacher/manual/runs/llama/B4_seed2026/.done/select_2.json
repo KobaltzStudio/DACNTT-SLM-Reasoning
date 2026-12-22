@@ -1,0 +1,4 @@
+{
+  "command": "/workspace/venv/bin/python /workspace/llama_manual/scripts/select_round.py --method B4 --seed 2026 --round 2 --run-dir /workspace/llama_manual/runs/llama/B4_seed2026 --pool /workspace/llama_manual/trajectory/pool/pool_llama_verified.jsonl --tokens /workspace/llama_manual/trajectory/pool/pool_llama_tokens.jsonl --nll /workspace/llama_manual/runs/llama/S0/nll.jsonl",
+  "elapsed_seconds": 0.9
+}
